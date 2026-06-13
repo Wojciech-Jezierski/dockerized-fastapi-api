@@ -13,3 +13,7 @@ def root():
 @app.get("/health")
 def health():
     return {"status": "ok"}
+
+@app.get("/users")
+def get_users():
+    return [{"id": 1, "name": "Alice"}, {"id": 2, "name": "Bob"}]
